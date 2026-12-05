@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Never commit Warcraft III archives or proprietary DLLs
+*.w3n
+*.w3x
+*.w3m
+*.mpq
+*.dll

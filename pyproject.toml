@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wc3-campaign-auditor"
+version = "0.1.0"
+description = "Zero-dependency static gameplay-logic and GameCache lineage auditors for Warcraft III maps and campaigns."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "CYFC-glitch", email = "365308058+CYFC-glitch@users.noreply.github.com" },
+]
+keywords = ["warcraft3", "wc3", "jass", "mpq", "gamecache", "static-analysis"]
+dependencies = []
+
+[project.scripts]
+wc3-audit = "wc3_campaign_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wc3_campaign_auditor*"]
